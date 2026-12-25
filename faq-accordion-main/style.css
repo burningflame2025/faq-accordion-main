@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(275, 100%, 97%);
+    min-height: 100vh;
+    font-family: 'Work Sans', sans-serif;
+
+    background-image: url("./assets/images/background-pattern-desktop.svg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size:100% auto;
+}
+
+.faq-container {
+    background-color: hsl(0, 100%, 100%);
+    width: 90%;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    display: block;
+}
+
+.faq-item {
+    padding: 20px 0;
+    border-bottom: 1px solid hsl(275, 100%, 97%);
+}
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: none;
+    background: none;
+    text-align: left;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    color: hsl(292, 42%, 14%);
+    cursor: pointer;
+}
+.question img {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+}
+
+.question:hover {
+    color: hsl(292, 16%, 49%);
+}
+
+.icon-minus{
+    display: none;
+}
+
+.faq-item.is-open .icon-plus {
+    display: none;
+}
+
+.faq-item.is-open .icon-minus {
+    display: block;
+}
+
+.answer {
+    font-size: 16px;
+    line-height: 1.5;
+    color: hsl(292, 16%, 49%);
+    margin-top: 10px;
+}
+
+.faq-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 40px;
+    font-weight: 700;
+    color: hsl(292, 42%, 14%);
+    margin: 10px;
+}
+
+.faq-title img {
+    width: 40px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        background-image: url("./assets/images/background-pattern-mobile.svg");
+    }
+
+    .faq-container {
+        width: calc(100% - 48px);
+        margin: 140px auto 40px;
+        padding: 27px;
+    }
+
+    .faq-title {
+        font-size: 32px;
+        gap: 20px;
+    }
+
+    .faq-title img {
+        width: 32px;
+    }
+
+    .question {
+        font-size: 17px;
+        gap: 20px;
+    }
+
+    .question img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .answer {
+        margin-top: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .faq-item {
+        padding: 20px 0;
+    }
+}
